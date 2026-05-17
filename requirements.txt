@@ -1,0 +1,7 @@
+pytest>=8.0
+pywinauto>=0.6.8
+Pillow>=10.0
+opencv-python>=4.8
+pytesseract>=0.3.10
+requests>=2.31
+PyYAML>=6.0

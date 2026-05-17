@@ -1,0 +1,17 @@
+id: MVP_SMOKE_003_project_save
+name: 使用 New Letter 工具栏动作重置信函模板
+app: qt_dockwidgets
+steps:
+  - action: app.launch
+  - action: ui.click_text
+    text: John Doe, Harmony Enterprises, 12 Lakeside, Ambleton
+  - action: ui.click_button
+    title: New Letter
+  - action: assert.letter_text
+    contains:
+      - Dear NAME,
+      - ADDRESS
+    not_contains:
+      - John Doe
+  - action: evidence.screenshot
+    name: MVP_SMOKE_003_project_save

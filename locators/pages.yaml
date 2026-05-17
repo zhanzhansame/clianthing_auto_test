@@ -1,0 +1,13 @@
+main_window:
+  qt_application:
+    title_re: .*(Application|Text Edit|Qt|untitled\.txt).*
+  qt_dockwidgets:
+    title_re: .*Dock Widgets.*
+
+dockwidgets:
+  editor:
+    control_type: Edit
+  customers_dock:
+    text: Customers
+  paragraphs_dock:
+    text: Paragraphs

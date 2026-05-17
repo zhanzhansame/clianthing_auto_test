@@ -1,0 +1,9 @@
+save_prompt:
+  buttons:
+    - Don't Save
+    - Do&n't Save
+    - Discard
+    - No
+    - "&No"
+    - 否(&N)
+    - 不保存

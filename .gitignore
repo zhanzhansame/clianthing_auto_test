@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local build outputs
+build_qt_application/
+build_qt_dockwidgets/
+build/
+dist/
+*.egg-info/
+
+# Runtime artifacts
+artifacts/screenshots/
+artifacts/logs/
+artifacts/controls/
+artifacts/reports/
+artifacts/evidence/
+
+# Local config and editor files
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+Desktop.ini

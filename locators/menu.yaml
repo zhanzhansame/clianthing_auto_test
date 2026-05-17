@@ -1,0 +1,13 @@
+dockwidgets:
+  new_letter:
+    type: button
+    title: New Letter
+  save:
+    type: button
+    title: Save
+  print:
+    type: button
+    title: Print
+  undo:
+    type: button
+    title: Undo

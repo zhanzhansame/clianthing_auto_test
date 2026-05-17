@@ -1,0 +1,12 @@
+apps:
+  qt_application:
+    exe: build_qt_application/release/application.exe
+    workdir: build_qt_application/release
+    title_re: .*(Application|Text Edit|Qt|untitled\.txt).*
+
+  qt_dockwidgets:
+    exe: build_qt_dockwidgets/release/dockwidgets.exe
+    workdir: build_qt_dockwidgets/release
+    title_re: .*Dock Widgets.*
+
+default_app: qt_dockwidgets

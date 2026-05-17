@@ -1,0 +1,20 @@
+strategy_order:
+  - uia_exact_text
+  - uia_control_type
+  - hotkey
+  - image
+  - ocr
+
+rules:
+  old_qt_widgets:
+    click_text_coords: [10, 10]
+    editor_click_coords: [20, 20]
+    prefer_process_scoped_window: true
+    save_prompt_buttons:
+      - Don't Save
+      - Do&n't Save
+      - Discard
+      - No
+      - "&No"
+      - 否(&N)
+      - 不保存
